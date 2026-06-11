@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/vectorstore/
+data/*.cache.json
+
+# 데모 영상(대용량) — GitHub 100MB/파일 제한 + 저장소 경량화 (사용자 요청: 데모영상 제외)
+*.mov
+*.mp4
+*.webm
+
+# 비밀키 파일(.env 외 'env' 도 제외 — AOAI/OpenAI 키 포함)
+/env
+env.local

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>중고호구탈출 — 기획 및 설계 (이상평)</title>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+  :root{ --ink:#1f232b; --muted:#5f6676; --line:#e3e7ed; --accent:#03c75a; --accent-d:#02a84c; --soft:#f5f7fa; }
+  *{ box-sizing:border-box; }
+  body{ font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif; color:var(--ink);
+        line-height:1.7; max-width:960px; margin:0 auto; padding:2.4rem 1.4rem 5rem; background:#fff; }
+  h1{ font-size:2.1rem; font-weight:900; margin:.2rem 0 .3rem; }
+  h2{ font-size:1.45rem; font-weight:850; margin:2.4rem 0 .8rem; padding-bottom:.4rem;
+      border-bottom:2px solid var(--accent); }
+  h3{ font-size:1.12rem; font-weight:800; margin:1.4rem 0 .4rem; color:#13351f; }
+  .lead{ background:var(--soft); border-left:4px solid var(--accent); border-radius:8px;
+         padding:1rem 1.2rem; margin:1rem 0 1.6rem; color:#33424c; }
+  .lead b{ color:var(--accent-d); }
+  ul{ margin:.4rem 0 .8rem; padding-left:1.3rem; } li{ margin:.28rem 0; }
+  code{ background:#eef2f6; padding:.08rem .35rem; border-radius:5px; font-size:.9em; }
+  .badge{ display:inline-block; background:#e7f8ef; color:#047a3b; border:1px solid #bfead1;
+          border-radius:999px; padding:.1rem .55rem; font-size:.8rem; font-weight:800; margin-left:.3rem; }
+  .grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:.7rem; margin:.8rem 0; }
+  .card{ border:1px solid var(--line); border-radius:10px; padding:.9rem 1rem; background:#fbfcfe; }
+  .card b{ color:var(--accent-d); }
+  .diagram{ border:1px solid var(--line); border-radius:12px; padding:1.2rem; background:var(--soft); margin:1rem 0; text-align:center; }
+  .note{ color:var(--muted); font-size:.9rem; }
+  .flow{ background:#0f1720; color:#d6f5e3; border-radius:10px; padding:.9rem 1.1rem; font-size:.92rem;
+         font-family:ui-monospace,monospace; line-height:1.6; overflow-x:auto; }
+  hr{ border:none; border-top:1px solid var(--line); margin:2rem 0; }
+  .tag{ color:var(--muted); font-size:.95rem; }
+</style>
+</head>
+<body>
+
+<h1>중고호구탈출</h1>
+<p class="tag">SK AX AI Bootcamp 최종 과제 — 나만의 End-to-End AI Agent 서비스 · 이상평</p>
+<div class="lead">
+  한 줄 정의: <b>내 조건에 맞는 '좋은 중고 전자기기 매물'을, 적정가·상태·사기위험까지 판단해 남보다 빠르게 알려주는 멀티에이전트 서비스.</b><br>
+  단순 키워드 알림(노이즈)이 아니라 <b>AI가 큐레이션한 "진짜 살 만한 매물"만</b> 콕 집어 알린다.
+</div>
+
+<h2>1. 프로젝트 개요</h2>
+
+<h3>1.1 기획 배경 (Pain Point)</h3>
+<ul>
+  <li>중고거래(당근/번개/중고나라)를 자주 쓰지만 <b>하루 종일 들여다볼 수 없다.</b></li>
+  <li>플랫폼 기본 키워드 알림은 <b>노이즈가 많다</b> — 비싸거나 상태 안 좋은 매물까지 다 알림.</li>
+  <li>상태·가격 좋은 매물은 <b>순식간에 "예약중/판매완료"</b> → 늘 한발 늦는다.</li>
+  <li>이 매물이 <b>적정가인지, 사기는 아닌지</b> 매번 직접 판단하는 피로.</li>
+</ul>
+
+<h3>1.2 핵심 아이디어 / 가치 제안</h3>
+<p>사용자가 등록한 <b>조건(watchlist)</b>에 맞는 매물을 여러 플랫폼에서 모아, AI가
+<b>① 적정가 판단 ② 상태·조건 부합도 ③ 사기 위험</b>을 진단한 뒤,
+<b>기준을 통과한 '진짜 살 만한 매물'만</b> 빠르게 알린다.</p>
+<ul>
+  <li><b>차별점:</b> 단순 키워드 알림(노이즈) → <b>AI 큐레이션 알림(시그널).</b></li>
+  <li><b>기대효과:</b> 좋은 매물을 놓치지 않고 빠르게 포착 + 가격·사기 판단 부담 제거.</li>
+</ul>
+
+<h3>1.3 대상 사용자 & 기대 UX</h3>
+<ul>
+  <li><b>타겟:</b> 중고 전자기기를 즐겨 사지만 계속 모니터링할 시간이 없는 구매자.</li>
+  <li><b>흐름:</b> ① 관심조건 등록(여러 개) → ② 자동 수집·판정 → <b>좋은 매물만 알림</b> →
+      ③ 즉석검색(자연어) → 즉시 조회·판정 → ④ 매물별 <b>적정가/상태/사기/매칭점수</b> 한눈에.</li>
+</ul>
+
+<h2>2. 기술 구성 (적용 기술 스택)</h2>
+<p class="note">설계 원칙: <b>"완주 보장 코어(필수 요건 전부) + 추가 보너스"</b> 분리. 실시간 수집은 캐시 폴백으로 감싸 데모가 안 깨지게.</p>
+
+<h3>2.1 Prompt Engineering</h3>
+<ul>
+  <li><b>역할 기반:</b> 시세분석가 / 상태감정사 / 사기탐지관 — 에이전트별 페르소나(전자기기 전반).</li>
+  <li><b>CoT:</b> 적정가 판단을 단계 추론(비교군 분포 → 스펙·부품가 보정 → 판정).</li>
+  <li><b>Few-shot:</b> 상태 등급(S/A/B/C)에 노트북·폰·태블릿 예시 제공해 일관성 확보.</li>
+  <li><b>출력 구조화:</b> 시세·상태·사기·비전·의도추출 5종 모두 <b>Pydantic JSON 스키마 강제.</b></li>
+</ul>
+
+<h3>2.2 LangChain / LangGraph 멀티에이전트 <span class="badge">필수 ✓</span></h3>
+<p>LangGraph <code>StateGraph</code>: <b>collect → (병렬) analyze_one → rank → notify.</b></p>
+<ul>
+  <li><b>수집:</b> <code>create_react_agent</code> + 검색 <b>Tool Calling(ReAct)</b>로 요청 해석·검색, 실패 시 폴백.</li>
+  <li><b>병렬 분석:</b> <code>Send</code> 팬아웃(map-reduce)으로 매물별 병렬 분석, <code>operator.add</code> 취합 (≈55초→22초).</li>
+  <li><b>시세:</b> 동일 스펙 비교군 분포(중앙값/사분위) + <b>부품가치(GPU/CPU/RAM/SSD) 보정</b> + RAG.</li>
+  <li><b>상태:</b> 제목·본문·<b>사진(비전)</b> → S/A/B/C + 배터리(성능%/사이클, 기기별 기준).</li>
+  <li><b>사기:</b> 저가율 + 위험키워드 + <b>사진도용(pHash)</b> 룰(결정론 점수) + RAG. UI에 계좌/전화 사기조회 딥링크.</li>
+  <li><b>Memory:</b> <code>MemorySaver</code>(단기·thread) + 파일 영속(관심조건·내 동네·본 매물).</li>
+</ul>
+
+<h3>2.3 RAG (Retrieval-Augmented Generation) <span class="badge">필수 ✓</span></h3>
+<ul>
+  <li><b>지식베이스 19문서:</b> 카테고리별 시세·스펙·감가, 상태 등급기준, 사기패턴/예방, 정품판별,
+      부품(GPU/CPU) 시세, 배터리 팽창 안전, 폰 통신사/할부·고급사기 등.</li>
+  <li><b>전처리/청킹:</b> <code>RecursiveCharacterTextSplitter</code> → 68 청크.</li>
+  <li><b>임베딩:</b> <code>text-embedding-3-large</code> (로컬 OpenAI / 제출 Azure AOAI, 동일 모델).</li>
+  <li><b>Vector DB:</b> <b>FAISS</b> (1회 빌드 후 저장 → 임베딩 호출 절약).</li>
+  <li><b>정적 RAG + 동적 검색 분리:</b> 잘 안 변하는 규칙(감가·스펙 프리미엄·사기패턴)은 정적 RAG,
+      자주 바뀌는 <b>현재 시세</b>는 실시간 매물 수집/MCP 검색이 담당.</li>
+</ul>
+
+<h3>2.4 서비스 개발 및 패키징 <span class="badge">필수 ✓</span></h3>
+<ul>
+  <li><b>FastAPI:</b> 즉석검색·관심목록 CRUD·스캔·알림·A2A 감정·자동스캔 토글 엔드포인트.</li>
+  <li><b>Streamlit:</b> 실시간 분석 탭(자연어 입력+플랫폼) · 관심목록 탭 · 🔔알림 탭 · 매물 카드(사진+판정+RAG 근거).</li>
+  <li><b>환경 토글:</b> <code>.env</code>의 <code>LLM_PROVIDER</code> 1줄로 로컬(OpenAI)↔제출(Azure AOAI) 전환.</li>
+  <li><b>모듈화:</b> <code>src/{config,tools,rag,agents,api,ui,memory,mcp_integration,a2a_integration}</code>, 키는 <code>.env</code>(.gitignore).</li>
+</ul>
+
+<h3>2.5 데이터 수집·필터 (차별화)</h3>
+<ul>
+  <li><b>3개 플랫폼:</b> 번개(API) / 당근(JSON-LD, 내 동네 기준) / 중고나라(RSC) — 제목·가격·이미지·상태·링크.</li>
+  <li><b>예약중/판매완료</b>는 후보에선 제외하되 <b>시세 분포엔 포함</b>(실거래가 신호).</li>
+  <li><b>카테고리 자동 감지</b>(노트북·데스크탑·조립PC·폰·태블릿) → 카테고리별 파싱/판정.</li>
+</ul>
+
+<h3>2.6 선택 확장 (전부 적용)</h3>
+<div class="grid">
+  <div class="card"><b>A. Structured Output / Function Calling / Reasoning ✓</b><br>Pydantic 5종 · 검색 도구 · CoT</div>
+  <div class="card"><b>멀티모달 비전(gpt-4o) ✓</b><br>사진으로 손상·구성품·배터리 OCR·스톡사진 판단</div>
+  <div class="card"><b>B. MCP ✓</b><br>검색도구를 FastMCP 서버(:8765)로 노출, 수집 에이전트가 langchain-mcp-adapters로 경유 호출</div>
+  <div class="card"><b>C. A2A 협업 ✓</b><br>감정 호스트(:10030)가 시세전문(:10031)·사기전문(:10032) 에이전트에게 A2A 병렬 자문→종합 (역할별 에이전트 협업)</div>
+  <div class="card"><b>Memory 심화 ✓</b><br>MemorySaver + 장기 메모리(이력·선호·본 매물→신규만 알림)</div>
+  <div class="card"><b>Langfuse 관측 ✓</b><br>트레이싱(키 있으면 전 과정 관측, 없으면 graceful)</div>
+</div>
+
+<h2>3. 시스템 구조 / 멀티에이전트 다이어그램</h2>
+<div class="diagram">
+<pre class="mermaid">
+flowchart TD
+    U([사용자]) --> UI[Streamlit UI :8501]
+    UI -->|/api/search·/watchlist/scan·/api/appraise| API[FastAPI :8500]
+    API --> G{{LangGraph StateGraph}}
+    G --> C["collect 노드<br/>ReAct + Tool Calling<br/>MCP 검색도구 / 캐시·실시간수집"]
+    C -->|Send 팬아웃 map-reduce| A["analyze_one × N 병렬"]
+    A --> P["시세분석<br/>분포 + 스펙·부품가 보정"]
+    A --> CD["상태평가<br/>Few-shot + 비전 gpt-4o"]
+    A --> FR["사기탐지<br/>룰 + 위험신호 + pHash"]
+    P --> RK["rank 노드<br/>종합점수·조건매칭·꼭사야돼"]
+    CD --> RK
+    FR --> RK
+    RK -->|operator.add 취합| NT[notify 노드] --> UI
+    RAG[("RAG · FAISS<br/>19문서 / 68청크<br/>text-embedding-3-large")] -.근거 인용.-> P
+    RAG -.-> CD
+    RAG -.-> FR
+    MEM[("Memory<br/>MemorySaver + 파일영속<br/>이력·동네·본매물")] -.-> G
+    SCH["백그라운드 스케줄러<br/>5분 자동스캔 → 신규매물 감지"] -.알림 누적.-> API
+    A2A["A2A 협업 :10030 호스트<br/>+ 시세전문:10031 · 사기전문:10032"] -.협업 자문.-> API
+    PLAT["당근 JSON-LD · 번개 API · 중고나라 RSC"] -.수집.-> C
+</pre>
+</div>
+<p class="note"><b>핵심 흐름:</b> 사용자 요청 → collect(ReAct가 도구 호출) → Send로 후보별 병렬 분석(시세·상태·사기, RAG 근거) → operator.add 취합 → rank(종합점수) → notify. 관심목록은 5분 스케줄러가 <b>신규 매물만</b> 감지해 알림.</p>
+
+<h3>서비스 플로우</h3>
+<div class="flow">조건/자연어 입력 → 수집(예약중 제외·플랫폼 필터) → 병렬 판정(시세·상태·배터리·사기·비전 + RAG 근거)
+→ 종합점수·조건매칭 → 기준통과 알림 → 카드 출력</div>
+
+<h2>4. 실행 결과</h2>
+<ul>
+  <li>예: "맥북 에어 M2 100만원 이하" → 후보 분석, 시세 저렴/적정/비쌈 + 상태등급 + 🔋배터리 + 🚨위험 + 📷사진분석 + 종합점수 정렬, 예약중 자동 제외.</li>
+  <li>카테고리 확장: 노트북·데스크탑/조립PC·아이폰/갤럭시·아이패드/갤탭 모두 판정. 부품 사양(RTX/Core Ultra/스냅드래곤)별 시세 보정.</li>
+  <li>성능: 검색 1회 ≈ 22초(병렬), 매물 1,000+건 캐시 기반. <span class="note">(데모 캡처/영상 별도 첨부)</span></li>
+</ul>
+
+<h2>5. 확장 현황 및 향후</h2>
+<ul>
+  <li><b>완료:</b> 맥북 → 노트북(윈도우)·데스크탑/조립PC·스마트폰·태블릿 확대(카테고리 자동감지 + 카테고리별 파싱/프롬프트/배터리기준/A2A 체크리스트). 부품가치 보정(RTX 50·Core Ultra·스냅드래곤 X 포함). 5분 자동스캔 스케줄러 + 신규매물 알림.</li>
+  <li><b>추가 완료:</b> A2A 협업 구조(감정 호스트+시세전문·사기전문), 가격 인하 추적 알림(💸), 결함(부품용/침수) 자동 C급 강등.</li>
+  <li><b>향후:</b> 가격 추세 그래프, 푸시 알림(슬랙/카톡), 전자기기 가족 추가(콘솔·카메라), 판매자 신뢰도 스코어링.</li>
+</ul>
+
+</body>
+</html>

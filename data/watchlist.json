@@ -1,0 +1,605 @@
+[
+  {
+    "keywords": "맥북 프로 m2pro",
+    "max_price": 1600000,
+    "min_grade": "A",
+    "id": 1,
+    "best_score": 82,
+    "best_price": 1000000,
+    "good_cache": {
+      "https://web.joongna.com/product/229424958": {
+        "platform": "joongna",
+        "title": "맥북 프로 M2 Pro 14인치 실버 512GB 16GB (사이클 14 / 배터리성능 100)",
+        "price": 1000000,
+        "url": "https://web.joongna.com/product/229424958",
+        "location": "",
+        "fetched_query": "맥북 프로 m2pro",
+        "image_url": "https://img2.joongna.com/media/original/2026/06/08/17808887575331dk_d35ux.jpg",
+        "image_urls": [
+          "https://img2.joongna.com/media/original/2026/06/08/17808887575331dk_d35ux.jpg",
+          "https://img2.joongna.com/media/original/2026/06/08/1780888757689y7c_z1gck.jpg",
+          "https://img2.joongna.com/media/original/2026/06/08/1780888757822KQo_ZEPES.jpg",
+          "https://img2.joongna.com/media/original/2026/06/08/1780888757974hXi_YDYBC.jpg",
+          "https://img2.joongna.com/media/original/2026/06/08/17808887580887XJ_SifKs.jpg",
+          "https://img2.joongna.com/media/original/2026/06/08/1780888758175mTd_PMHvA.jpg"
+        ],
+        "status": "available",
+        "free_shipping": null,
+        "description": "애플 맥북 프로 M2 14인치 실버 색상입니다.    진짜 거의 안써서 상태 최상입니다. (사이클 14, 배터리성능 100%)  23년3월구매입니다   박스랑 충전기도 포함입니다.    맥북 프로 M2 Pro 14인치 실버 512GB 16GB (배터리성능 100/사이클 14)    - CPU 10 core / GPU 16 core  - Memory 16GB / SSD 512GB  - 색상 : 실버  - 구매년월 : 2023년 3월  - 사이클 14 / 배터리 성능 100%  - 박스O, 전원 어댑터O",
+        "model": {
+          "category": "mac",
+          "brand": null,
+          "model": null,
+          "storage": null,
+          "line": "pro",
+          "chip": "m2_pro",
+          "size": "14",
+          "ram": "16gb",
+          "ssd": "512",
+          "gpu_core": "16",
+          "fullchip": false,
+          "gpu": null,
+          "cpu": null
+        },
+        "model_key": "pro/m2_pro/14",
+        "dup_count": 1,
+        "price_eval": {
+          "verdict": "저렴",
+          "fair_price_range": "1,450,000~1,650,000원",
+          "reason": "동일 비교군 중앙값(1,580,500원)보다 낮은 가격 — 저렴한 편이에요. 현재 판매중인 동일 스펙의 중앙값이 1,580,500원으로, 매물 가격 1,000,000원은 37% 저렴하지만, 스펙 보정 후 적정가보다 낮아 비쌈으로 판단됨.",
+          "stats": {
+            "n": 9,
+            "median": 1580500,
+            "q1": 1450000,
+            "q3": 1650000,
+            "min": 1000000,
+            "max": 1999999
+          },
+          "comparable": "동일 RAM 16GB·SSD 512 11건",
+          "current_stats": {
+            "n": 9,
+            "median": 1580500,
+            "q1": 1450000,
+            "q3": 1650000,
+            "min": 1000000,
+            "max": 1999999
+          },
+          "past_stats": null,
+          "rag": [
+            "스펙별 가격 보정 기준 (중요 — 같은 모델도 스펙 따라 가격 크게 다름)",
+            "MacBook Pro",
+            "시세 판정 메모"
+          ],
+          "model_key": "pro/m2_pro/14"
+        },
+        "condition": {
+          "grade": "A",
+          "battery": "사이클 31, 성능 100%",
+          "signals": [
+            "상태 최상",
+            "박스 포함",
+            "충전기 포함",
+            "2023년 3월 구매"
+          ],
+          "reason": "거의 안써서 상태 최상이며, 배터리 성능과 사이클이 우수함.",
+          "rag": [
+            "상태 키워드 → 등급 신호",
+            "배터리 팽창(스웰링)·안전 위험 통합 가이드 (전 기기 공통)"
+          ]
+        },
+        "fraud": {
+          "risk": "안전",
+          "score": 0,
+          "reason": "중고거래에서 사기 위험은 주로 적정가 대비 37% 저가 매물에서 발생할 수 있으며, 이는 고위험 저가로 분류됩니다. 이러한 매물은 사기 패턴에 따라 '급처'나 '오늘만' 등의 문구가 동반될 경우 더욱 위험성이 높아집니다.",
+          "advice": "직거래+실물확인 또는 안전결제(에스크로) 권장. 시세보다 과도히 싸면 사유 확인.",
+          "rule_signals": [
+            "적정가 대비 37% 저가(고위험 저가)"
+          ],
+          "discount_pct": 37,
+          "rag": [
+            "중고거래 사기 패턴 · 위험 신호 · 예방 가이드",
+            "중고폰 통신사·할부·자급제 판별 가이드 (사기·분쟁 회피)"
+          ]
+        },
+        "vision": {
+          "damage_level": "없음",
+          "visible_points": [
+            "노트북",
+            "충전기",
+            "박스",
+            "설명서"
+          ],
+          "battery_in_photo": "사이클 31, 성능 100%",
+          "specs_in_photo": "없음",
+          "is_stock_photo": false,
+          "note": "제품은 깨끗하며, 배터리 사이클은 31회, 성능은 100%로 표시됨."
+        },
+        "match": true,
+        "score": 82,
+        "must_buy": true,
+        "battery_note": "배터리 100%(최상)",
+        "battery_pts": 12,
+        "vision_note": "제품은 깨끗하며, 배터리 사이클은 31회, 성능은 100%로 표시됨.",
+        "vision_adj": 0
+      }
+    },
+    "scanned_once": true
+  },
+  {
+    "keywords": "맥북 프로 16 m1pro",
+    "max_price": 1300000,
+    "min_grade": "A",
+    "id": 2,
+    "best_score": 59,
+    "best_price": 820000,
+    "good_cache": {
+      "https://web.joongna.com/product/229068622": {
+        "platform": "joongna",
+        "title": "맥북 프로 M1 Pro 16인치 512GB 기본형 스페이스 그레이",
+        "price": 820000,
+        "url": "https://web.joongna.com/product/229068622",
+        "location": "",
+        "fetched_query": "맥북 프로 16 m1pro",
+        "image_url": "https://img2.joongna.com/media/original/2026/05/28/1779951919755VkF_5KH8I.jpg",
+        "image_urls": [
+          "https://img2.joongna.com/media/original/2026/05/28/1779951919755VkF_5KH8I.jpg",
+          "https://img2.joongna.com/media/original/2026/05/28/1779951919848TPc_HrFO9.jpg",
+          "https://img2.joongna.com/media/original/2026/05/28/17799519199017Sp_6GIqe.jpg"
+        ],
+        "status": "available",
+        "free_shipping": null,
+        "description": "맥북 프로 M1 Pro 16인치 512GB 스페이스 그레이 사이클 수 141회, 성능 최대치 88%입니다   외관 실기스 하나 없는 제품이고 영상 시청용으로만 사용하였습니다.   충전기와 본체만 있습니다   포항 중앙동 직거래 택배 우체국거래  안전안해요",
+        "model": {
+          "category": "mac",
+          "brand": null,
+          "model": null,
+          "storage": null,
+          "line": "pro",
+          "chip": "m1_pro",
+          "size": "16",
+          "ram": null,
+          "ssd": "512",
+          "gpu_core": null,
+          "fullchip": false,
+          "gpu": null,
+          "cpu": null
+        },
+        "model_key": "pro/m1_pro/16",
+        "dup_count": 1,
+        "price_eval": {
+          "verdict": "적정",
+          "fair_price_range": "700,000~750,000원",
+          "reason": "이 매물 사양(8GB·256GB 등 포함) 기준 적정가 700,000~750,000원 범위로, 적정한 가격이에요.",
+          "stats": {
+            "n": 43,
+            "median": 1270000,
+            "q1": 1170000,
+            "q3": 1360000,
+            "min": 820000,
+            "max": 2500000
+          },
+          "comparable": "동일 SSD 512 71건 ·RAM미상",
+          "current_stats": {
+            "n": 43,
+            "median": 1270000,
+            "q1": 1170000,
+            "q3": 1360000,
+            "min": 820000,
+            "max": 2500000
+          },
+          "past_stats": {
+            "n": 28,
+            "median": 1265000,
+            "q1": 1180000,
+            "q3": 1400000,
+            "min": 940000,
+            "max": 1600000
+          },
+          "rag": [
+            "스펙별 가격 보정 기준 (중요 — 같은 모델도 스펙 따라 가격 크게 다름)",
+            "MacBook Neo (2026.3, 보급형 — M칩 아님)",
+            "노트북 CPU·GPU 등급표 (스펙 보정용)"
+          ],
+          "model_key": "pro/m1_pro/16"
+        },
+        "condition": {
+          "grade": "A",
+          "battery": "사이클 141회, 성능 88%",
+          "signals": [
+            "외관 실기스 없음",
+            "영상 시청용으로 사용",
+            "충전기와 본체만 포함"
+          ],
+          "reason": "A급 외관 상태, 배터리 성능 양호",
+          "rag": [
+            "상태 키워드 → 등급 신호",
+            "배터리 팽창(스웰링)·안전 위험 통합 가이드 (전 기기 공통)"
+          ]
+        },
+        "fraud": {
+          "risk": "안전",
+          "score": 0,
+          "reason": "중고거래에서 사기 위험은 주로 매물의 가격이 적정가 대비 35% 이상 저렴할 때 발생할 수 있으며, 이는 고위험 저가로 분류됩니다. 또한, 택배 선입금 유도, 외부 메신저로의 유도, 안전결제 거부 등의 패턴이 동반될 경우 사기 가능성이 더욱 높아집니다.",
+          "advice": "직거래+실물확인 또는 안전결제(에스크로) 권장. 시세보다 과도히 싸면 사유 확인.",
+          "rule_signals": [
+            "적정가 대비 35% 저가(고위험 저가)"
+          ],
+          "discount_pct": 35,
+          "rag": [
+            "중고거래 사기 패턴 · 위험 신호 · 예방 가이드",
+            "중고폰 통신사·할부·자급제 판별 가이드 (사기·분쟁 회피)"
+          ]
+        },
+        "vision": {
+          "damage_level": "없음",
+          "visible_points": [
+            "노트북 상판",
+            "키보드",
+            "트랙패드",
+            "디스플레이",
+            "하판",
+            "로고"
+          ],
+          "battery_in_photo": "없음",
+          "specs_in_photo": "없음",
+          "is_stock_photo": false,
+          "note": "외관이 깨끗하고 손상 없음."
+        },
+        "match": true,
+        "score": 59,
+        "must_buy": false,
+        "battery_note": "배터리 88%(보통)",
+        "battery_pts": 4,
+        "vision_note": "외관이 깨끗하고 손상 없음.",
+        "vision_adj": 0
+      }
+    },
+    "scanned_once": true
+  },
+  {
+    "keywords": "맥북프로 16 m4pro",
+    "max_price": 2700000,
+    "min_grade": "A",
+    "id": 3,
+    "best_score": 67,
+    "best_price": 2560000,
+    "good_cache": {
+      "https://m.bunjang.co.kr/products/412062608": {
+        "platform": "bunjang",
+        "title": "맥북프로 16 m4pro 24GB, 512GB 블랙",
+        "price": 2600000,
+        "url": "https://m.bunjang.co.kr/products/412062608",
+        "location": "서울특별시 금천구 가산동",
+        "fetched_query": "맥북프로 16 m4pro",
+        "image_url": "https://media.bunjang.co.kr/product/412062608_1_1780466466_w640.jpg",
+        "image_urls": [
+          "https://media.bunjang.co.kr/product/412062608_1_1780466466_w900.jpg"
+        ],
+        "status": "available",
+        "free_shipping": false,
+        "description": "16인치 블랙 색상입니다.\n배터리 성능 100%\n\n찍힘, 기스 없이 상태 완벽합니다.\n구성품 모두 가지고 있습니다.\n\n택배 거래시 파손 면책 동의로 간주,\n직거래는 구로지털단지역에서 가능합니다 램 24GB 저장 512GB 상태 사용감 없음",
+        "model": {
+          "category": "mac",
+          "brand": null,
+          "model": null,
+          "storage": null,
+          "line": "pro",
+          "chip": "m4_pro",
+          "size": "16",
+          "ram": "24gb",
+          "ssd": "512",
+          "gpu_core": null,
+          "fullchip": false,
+          "gpu": null,
+          "cpu": null,
+          "year": null
+        },
+        "model_key": "pro/m4_pro/16",
+        "_detail_done": true,
+        "dup_count": 1,
+        "price_eval": {
+          "verdict": "적정",
+          "fair_price_range": "2,600,000~3,100,000원",
+          "reason": "현재 판매중인 매물의 중앙값이 2,900,000원으로, 매물 가격인 2,600,000원은 중앙값보다 10% 낮아 적정 가격으로 판단됨. 과거 판매완료 매물의 중앙값도 2,600,000원이므로 가격 안정성이 있음.",
+          "stats": {
+            "n": 15,
+            "median": 2900000,
+            "q1": 2600000,
+            "q3": 3100000,
+            "min": 2600000,
+            "max": 3650000
+          },
+          "comparable": "동일 RAM 24GB·SSD 512 22건",
+          "current_stats": {
+            "n": 15,
+            "median": 2900000,
+            "q1": 2600000,
+            "q3": 3100000,
+            "min": 2600000,
+            "max": 3650000
+          },
+          "past_stats": {
+            "n": 7,
+            "median": 2600000,
+            "q1": 2550000,
+            "q3": 2800000,
+            "min": 1500000,
+            "max": 2950000
+          },
+          "rag": [
+            "스펙별 가격 보정 기준 (중요 — 같은 모델도 스펙 따라 가격 크게 다름)",
+            "맥북(MacBook) 모델별 스펙 · 출시가 · 감가/보정 규칙",
+            "MacBook Pro"
+          ],
+          "model_key": "pro/m4_pro/16"
+        },
+        "condition": {
+          "grade": "A",
+          "battery": "배터리 성능 100%",
+          "signals": [
+            "상태 완벽",
+            "찍힘, 기스 없음",
+            "구성품 모두 보유"
+          ],
+          "reason": "A급 상태로, 사용감이 없고 배터리 성능이 최상이며, 외관 손상도 없음.",
+          "rag": [
+            "상태 키워드 → 등급 신호",
+            "배터리 팽창(스웰링)·안전 위험 통합 가이드 (전 기기 공통)"
+          ]
+        },
+        "fraud": {
+          "risk": "안전",
+          "score": 0,
+          "reason": "중고거래에서 사기 위험은 주로 판매자가 제시하는 조건이나 거래 방식에서 발생할 수 있습니다. 예를 들어, 택배 선입금을 요구하거나 안전결제를 거부하는 경우, 또는 외부 메신저로의 유도는 사기 가능성을 높이는 신호입니다.",
+          "advice": "직거래+실물확인 또는 안전결제(에스크로) 권장. 시세보다 과도히 싸면 사유 확인.",
+          "rule_signals": [],
+          "discount_pct": 4,
+          "rag": [
+            "중고거래 사기 패턴 · 위험 신호 · 예방 가이드",
+            "중고폰 통신사·할부·자급제 판별 가이드 (사기·분쟁 회피)"
+          ]
+        },
+        "vision": {
+          "damage_level": "없음",
+          "visible_points": [
+            "MacBook Pro 박스",
+            "노트북 상판"
+          ],
+          "battery_in_photo": "없음",
+          "specs_in_photo": "없음",
+          "is_stock_photo": false,
+          "note": "제품이 박스에 포장된 상태로 외관 손상 없음."
+        },
+        "match": true,
+        "score": 67,
+        "must_buy": false,
+        "battery_note": "배터리 100%(최상)",
+        "battery_pts": 12,
+        "vision_note": "제품이 박스에 포장된 상태로 외관 손상 없음.",
+        "vision_adj": 0
+      },
+      "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-16%EC%9D%B8%EC%B9%98-m4-pro-24gb-512g%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B7%B8%EB%A0%88%EC%9D%B4-e5zn5w55dud5/": {
+        "platform": "daangn",
+        "title": "맥북프로 16인치 M4 Pro 24GB 512G스페이스 그레이",
+        "price": 2600000,
+        "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-16%EC%9D%B8%EC%B9%98-m4-pro-24gb-512g%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B7%B8%EB%A0%88%EC%9D%B4-e5zn5w55dud5/",
+        "location": "보정동-1687",
+        "fetched_query": "맥북프로 16 m4pro",
+        "image_url": "https://img.kr.gcp-karroter.net/origin/article/202606/1781009751265e4422c8a2f05869788966f92aa3076d394dd1a88d44a39aa2e1decb99345f59e3.webp?q=82&s=300x300&t=crop&service=webapp&f=webp",
+        "image_urls": [
+          "https://img.kr.gcp-karroter.net/origin/article/202606/1781009751265e4422c8a2f05869788966f92aa3076d394dd1a88d44a39aa2e1decb99345f59e3.webp?q=82&s=300x300&t=crop&service=webapp&f=webp"
+        ],
+        "status": "available",
+        "free_shipping": null,
+        "description": "메모리는 24GB, 저장공간은 512G입니다\n풀박입니다.\n배터리사이클 57회(성능최대치 100%)\n\n+ tyonit 독 함께 드립니다(각개는 하지 않아요)",
+        "model": {
+          "category": "mac",
+          "brand": null,
+          "model": null,
+          "storage": null,
+          "line": "pro",
+          "chip": "m4_pro",
+          "size": "16",
+          "ram": "24gb",
+          "ssd": "512",
+          "gpu_core": null,
+          "fullchip": false,
+          "gpu": null,
+          "cpu": null,
+          "year": null
+        },
+        "model_key": "pro/m4_pro/16",
+        "_detail_done": true,
+        "dup_count": 1,
+        "price_eval": {
+          "verdict": "적정",
+          "fair_price_range": "2,600,000~3,100,000원",
+          "reason": "현재 판매중인 동일 스펙의 중앙값이 2,900,000원으로, 매물 가격 2,600,000원은 중앙값보다 10% 낮아 적정 가격으로 판단됨. 과거 판매완료 데이터에서도 중앙값이 2,600,000원이었으므로 가격 안정성이 확인됨.",
+          "stats": {
+            "n": 15,
+            "median": 2900000,
+            "q1": 2600000,
+            "q3": 3100000,
+            "min": 2600000,
+            "max": 3650000
+          },
+          "comparable": "동일 RAM 24GB·SSD 512 22건",
+          "current_stats": {
+            "n": 15,
+            "median": 2900000,
+            "q1": 2600000,
+            "q3": 3100000,
+            "min": 2600000,
+            "max": 3650000
+          },
+          "past_stats": {
+            "n": 7,
+            "median": 2600000,
+            "q1": 2550000,
+            "q3": 2800000,
+            "min": 1500000,
+            "max": 2950000
+          },
+          "rag": [
+            "스펙별 가격 보정 기준 (중요 — 같은 모델도 스펙 따라 가격 크게 다름)",
+            "MacBook Neo (2026.3, 보급형 — M칩 아님)",
+            "노트북 CPU·GPU 등급표 (스펙 보정용)"
+          ],
+          "model_key": "pro/m4_pro/16"
+        },
+        "condition": {
+          "grade": "A",
+          "battery": "사이클 57회, 성능 100%",
+          "signals": [
+            "풀박스",
+            "배터리 성능 100%"
+          ],
+          "reason": "A급, 상태 좋음, 배터리 성능 양호",
+          "rag": [
+            "상태 키워드 → 등급 신호",
+            "배터리 팽창(스웰링)·안전 위험 통합 가이드 (전 기기 공통)"
+          ]
+        },
+        "fraud": {
+          "risk": "안전",
+          "score": 0,
+          "reason": "중고거래에서 사기 위험은 주로 판매자가 제시하는 조건이나 거래 방식에서 발생할 수 있습니다. 특히, 택배 선입금 유도나 안전결제 거부와 같은 거래 방식은 사기 가능성을 높이는 신호입니다.",
+          "advice": "직거래+실물확인 또는 안전결제(에스크로) 권장. 시세보다 과도히 싸면 사유 확인.",
+          "rule_signals": [],
+          "discount_pct": 4,
+          "rag": [
+            "중고거래 사기 패턴 · 위험 신호 · 예방 가이드",
+            "중고폰 통신사·할부·자급제 판별 가이드 (사기·분쟁 회피)"
+          ]
+        },
+        "vision": null,
+        "match": true,
+        "score": 67,
+        "must_buy": false,
+        "battery_note": "배터리 100%(최상)",
+        "battery_pts": 12,
+        "vision_note": "",
+        "vision_adj": 0
+      },
+      "https://web.joongna.com/product/219573376": {
+        "platform": "joongna",
+        "title": "맥북프로 16 M4 pro (대구)",
+        "price": 2560000,
+        "url": "https://web.joongna.com/product/219573376",
+        "location": "",
+        "fetched_query": "맥북프로 16 m4pro",
+        "image_url": "https://img2.joongna.com/media/original/2025/09/16/1757997478224ydc_6ZxS6.jpg",
+        "image_urls": [
+          "https://img2.joongna.com/media/original/2025/09/16/1757997478224ydc_6ZxS6.jpg",
+          "https://img2.joongna.com/media/original/2025/09/16/1757997478224YAW_btUnZ.jpg"
+        ],
+        "status": "available",
+        "free_shipping": null,
+        "description": "맥북프로 16 기본형 c언어 코딩 찔끔하다가 이제 거의 안 써서 팝니다 4개월 전에 사고 지금까지 사용시간 20시간을 넘긴적은 없어서 상태가 좋습니다 색깔 블랙입니다  m4 pro 24GB 메모리 512 SSD  배송으로 받으실거면 배송비는 구매자부담  네고 조금 가능합니다  구매하시면 매직마우스2 + 충전기도 드립니다.",
+        "model": {
+          "category": "mac",
+          "brand": null,
+          "model": null,
+          "storage": null,
+          "line": "pro",
+          "chip": "m4_pro",
+          "size": "16",
+          "ram": "24gb",
+          "ssd": "512",
+          "gpu_core": null,
+          "fullchip": false,
+          "gpu": null,
+          "cpu": null,
+          "year": null
+        },
+        "model_key": "pro/m4_pro/16",
+        "_detail_done": true,
+        "dup_count": 1,
+        "price_eval": {
+          "verdict": "적정",
+          "fair_price_range": "2,600,000~3,100,000원",
+          "reason": "현재 판매중인 동일 스펙의 중앙값이 2,900,000원이며, 매물 가격은 2,560,000원으로 약 12% 저렴하다. 과거 판매완료 데이터에서도 중앙값이 2,600,000원이므로, 현재 가격은 적정 범위 내에 있다.",
+          "stats": {
+            "n": 15,
+            "median": 2900000,
+            "q1": 2600000,
+            "q3": 3100000,
+            "min": 2600000,
+            "max": 3650000
+          },
+          "comparable": "동일 RAM 24GB·SSD 512 22건",
+          "current_stats": {
+            "n": 15,
+            "median": 2900000,
+            "q1": 2600000,
+            "q3": 3100000,
+            "min": 2600000,
+            "max": 3650000
+          },
+          "past_stats": {
+            "n": 7,
+            "median": 2600000,
+            "q1": 2550000,
+            "q3": 2800000,
+            "min": 1500000,
+            "max": 2950000
+          },
+          "rag": [
+            "스펙별 가격 보정 기준 (중요 — 같은 모델도 스펙 따라 가격 크게 다름)",
+            "MacBook Pro",
+            "시세 판정 메모"
+          ],
+          "model_key": "pro/m4_pro/16"
+        },
+        "condition": {
+          "grade": "A",
+          "battery": "정보없음",
+          "signals": [
+            "상태좋음",
+            "사용시간 20시간 이하",
+            "구성품 포함(매직마우스2 + 충전기)"
+          ],
+          "reason": "4개월 사용, 사용시간 짧고 외관 깨끗함.",
+          "rag": [
+            "상태 키워드 → 등급 신호",
+            "배터리 팽창(스웰링)·안전 위험 통합 가이드 (전 기기 공통)"
+          ]
+        },
+        "fraud": {
+          "risk": "안전",
+          "score": 0,
+          "reason": "이 매물은 사기 위험이 낮으며, 가격이 정상 범위에 있어 사기 패턴에 해당하지 않습니다. 위험 신호가 없으므로 안전한 거래로 판단됩니다.",
+          "advice": "직거래+실물확인 또는 안전결제(에스크로) 권장. 시세보다 과도히 싸면 사유 확인.",
+          "rule_signals": [],
+          "discount_pct": 5,
+          "rag": [
+            "중고거래 사기 패턴 · 위험 신호 · 예방 가이드",
+            "중고폰 통신사·할부·자급제 판별 가이드 (사기·분쟁 회피)"
+          ]
+        },
+        "vision": {
+          "damage_level": "없음",
+          "visible_points": [
+            "노트북",
+            "키보드",
+            "트랙패드",
+            "디스플레이",
+            "마우스"
+          ],
+          "battery_in_photo": "없음",
+          "specs_in_photo": "없음",
+          "is_stock_photo": false,
+          "note": "노트북 외관은 깨끗하며, 두 번째 이미지는 주문 확인 화면으로 보입니다."
+        },
+        "match": true,
+        "score": 55,
+        "must_buy": false,
+        "battery_note": "배터리정보없음",
+        "battery_pts": 0,
+        "vision_note": "노트북 외관은 깨끗하며, 두 번째 이미지는 주문 확인 화면으로 보입니다.",
+        "vision_adj": 0
+      }
+    },
+    "scanned_once": true
+  }
+]
